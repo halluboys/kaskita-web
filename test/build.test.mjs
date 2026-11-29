@@ -37,6 +37,11 @@ test('both CTAs use the public release and match the version, Android requiremen
   assert.ok(html.includes(release.version));
   assert.ok(html.includes(`Android ${release.minimumAndroid}`));
   assert.ok(html.includes(release.sha256));
+  const size = (release.bytes / 1048576).toLocaleString('id-ID', { maximumFractionDigits: 1 });
+  assert.equal(html.split(`<span data-size>${size} MB</span>`).length - 1, 2);
+  const ogDescription = html.match(/<meta property="og:description" content="([^"]+)">/)?.[1];
+  assert.ok(ogDescription?.includes(`KasKita ${release.version}`));
+  assert.ok(html.includes(`<summary>Apa yang baru di versi ${release.version}?</summary>`));
   assert.ok(!html.includes('{{'));
   assert.ok(!html.includes('href="/download/'));
 });
