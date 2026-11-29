@@ -16,12 +16,12 @@ Buka `http://localhost:8788`.
 
 ## APK
 
-APK berada di [GitHub Releases](https://github.com/halluboys/kaskita-web/releases/tag/v1.4.7), bukan di riwayat Git. GitHub menormalkan spasi nama aset menjadi titik (`KasKita.1.4.7.apk`); isi berkas sama persis dengan `KasKita 1.4.7.apk` yang ditandatangani.
+APK berada di [GitHub Releases](https://github.com/halluboys/kaskita-web/releases/tag/v1.4.8), bukan di riwayat Git. GitHub menormalkan spasi nama aset menjadi titik (`KasKita.1.4.8.apk`); isi berkas sama persis dengan `KasKita 1.4.8.apk` yang ditandatangani.
 
 `release.json` adalah sumber versi, URL unduh, ukuran, persyaratan Android, dan SHA-256. Kedua tombol unduh dan checksum dibuat dari metadata yang sama. Untuk memeriksa berkas APK lokal:
 
 ```sh
-npm run verify-apk -- "/path/to/KasKita 1.4.7.apk"
+npm run verify-apk -- "/path/to/KasKita 1.4.8.apk"
 ```
 
 Situs tidak membangun ulang atau menandatangani APK dan tidak menyimpan data pembukuan pengguna. Font Plus Jakarta Sans disertakan sesuai lisensi OFL di `public/fonts/OFL.txt`.
