@@ -1,6 +1,6 @@
 # Situs unduh KasKita
 
-Landing page publik berbahasa Indonesia untuk KasKita: fitur lengkap, empat screenshot aplikasi versi 1.4.6 dan satu contoh PDF versi 1.4.7, galeri dengan zoom, panduan pemasangan, FAQ, dan unduhan APK asli. Disajikan di [https://kaskita.haluboy.org](https://kaskita.haluboy.org) lewat Cloudflare Workers (Static Assets). Kode aplikasi Android tetap privat.
+Landing page publik berbahasa Indonesia untuk KasKita: fitur lengkap, empat screenshot aplikasi versi 1.4.6 dan satu contoh PDF versi 1.4.7, galeri dengan zoom, panduan pemasangan, FAQ, dan unduhan APK asli. Disajikan di [https://kaskita.sookeystore.com](https://kaskita.sookeystore.com) lewat Cloudflare Workers (Static Assets). Kode aplikasi Android tetap privat.
 
 ## Menjalankan lokal
 
@@ -28,10 +28,10 @@ Situs tidak membangun ulang atau menandatangani APK dan tidak menyimpan data pem
 
 ## Publikasi ke Cloudflare Workers
 
-Konfigurasi ada di `wrangler.jsonc` dengan static assets (`./dist`) dan custom domain `kaskita.haluboy.org` (Cloudflare otomatis menyiapkan DNS dan sertifikat HTTPS pada zona `haluboy.org`).
+Konfigurasi ada di `wrangler.jsonc` dengan static assets (`./dist`) dan dua Custom Domain: `kaskita.sookeystore.com` untuk situs dan `kaskita.haluboy.org` untuk pengalihan permanen (301). Pengalihan mempertahankan path dan query URL. Cloudflare menyiapkan DNS dan sertifikat HTTPS untuk Custom Domain; tidak perlu membuat record DNS manual.
 
 ```sh
 CLOUDFLARE_ACCOUNT_ID=... CLOUDFLARE_API_TOKEN=... npm run deploy
 ```
 
-Perlu izin token: **Workers Scripts: Edit** (akun) dan **Zone: Read** + **Workers Routes: Edit** (zona `haluboy.org`).
+Perlu izin token: **Workers Scripts: Edit** pada akun Worker dan **Zone: Read** untuk kedua zona (`sookeystore.com` dan `haluboy.org`). Untuk menambahkan domain lewat dasbor, buka **Workers & Pages → kaskita-web → Settings → Domains & Routes → Add → Custom Domain**.

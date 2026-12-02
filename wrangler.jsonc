@@ -1,11 +1,18 @@
 {
   "name": "kaskita-web",
+  "main": "worker.js",
   "compatibility_date": "2026-11-25",
   "assets": {
     "directory": "./dist",
-    "not_found_handling": "404-page"
+    "binding": "ASSETS",
+    "not_found_handling": "404-page",
+    "run_worker_first": true
   },
   "routes": [
+    {
+      "pattern": "kaskita.sookeystore.com",
+      "custom_domain": true
+    },
     {
       "pattern": "kaskita.haluboy.org",
       "custom_domain": true

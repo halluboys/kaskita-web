@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://kaskita.haluboy.org/sitemap.xml
+Sitemap: https://kaskita.sookeystore.com/sitemap.xml
