@@ -1,8 +1,8 @@
 {
-  "version": "1.4.8",
-  "filename": "KasKita 1.4.8.apk",
-  "bytes": 69091067,
-  "sha256": "89dfcf0e34e5d5bdcfb137272a90547386eb0f4615af33020621f8544e5d410c",
-  "downloadUrl": "https://github.com/halluboys/kaskita-web/releases/download/v1.4.8/KasKita.1.4.8.apk",
+  "version": "1.4.9",
+  "filename": "KasKita 1.4.9.apk",
+  "bytes": 69101074,
+  "sha256": "be48f64e43080af37f54fc6510881f24e84dd5e57b5b2f15e9cb32839735a59e",
+  "downloadUrl": "https://github.com/halluboys/kaskita-web/releases/download/v1.4.9/KasKita.1.4.9.apk",
   "minimumAndroid": "7.0"
 }
